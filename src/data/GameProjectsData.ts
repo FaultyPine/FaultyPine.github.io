@@ -58,6 +58,28 @@ export default [
         </div>
     `, "#c10606", false, true),
 
+new ProjectData("project-tinyengine", "Tiny Engine", "img/projects/tinyengine.png", `
+    <div class="paragraph">
+        My first hobby engine. Implemented shader effects, core engine tech, and made a small game in it.
+        <figure>
+            <img class="pc-screenshot" src="img/projects/tinyengine.png" />
+            <figcaption>simple test scene</figcaption>
+        </figure>  
+        <figure>
+            <img class="pc-screenshot" src="img/projects/tinyengine-potp.png"/>
+            <figcaption>Part of the Pack game screenshot</figcaption>
+        </figure>  
+        <figure>
+            <img class="pc-screenshot" src="img/projects/tinyengine-quadtree.png"/>
+            <figcaption>Quadtree impl</figcaption>
+        </figure>  
+        <figure>
+            <img class="pc-screenshot" src="img/projects/tinyengine-sketchoutline.png"/>
+            <figcaption>Sketch/outline effect</figcaption>
+        </figure>  
+
+    `, "#095296", false, true),
+
     new ProjectData("project-UnityShaderExperimentation", "Unity Shader Experimentation", "img/projects/unity_logo.png", `
     <div class="paragraph">
         Just some little Unity projects that I used to learn about shaders.

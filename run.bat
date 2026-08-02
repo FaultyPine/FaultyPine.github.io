@@ -1,3 +1,4 @@
 @echo off
 
-npm run serve
+set "NODE_OPTIONS=--openssl-legacy-provider"
+npm.cmd run serve
