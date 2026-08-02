@@ -5,7 +5,8 @@ export default [
     `
     <div class="paragraph">
      <strong>Brawlback</strong> is a <i>W.I.P.</i> service comprised of a modification for Super Smash Bros Brawl as well as a fork of the <a href="https://dolphin-emu.org/">Dolphin Emulator</a>.
-     <br/>To find out more, or join the discord server, see the <a href="https://www.patreon.com/brawlback">Patreon</a> page.
+     <br/>The main technical features I implemented are a implementation of rollback netcode, 
+          a modification to the emulator's JIT to track and "rewind" dirty memory pages, and systems involved to rollback (go backward in time) and resimulate (jump forward in time) the game.
      <br/>
      </div>
 
@@ -216,6 +217,12 @@ export default [
     <iframe height="167" frameborder="0" src="https://itch.io/embed/1317215" width="552"><a href="https://faultypine.itch.io/solary">Solary by PiNE</a></iframe>
     </div>
 
+    `, "#5a78af", false, false),
+
+    new ProjectData("wave-function-impl", "Wave Function Collapse Implementation", "img/projects/wfc.png", `
+    <div class="paragraph">
+        Researched and implemented the Wave Function Collapse algorithm. Watch it generate random permutations <a href="https://github.com/FaultyPine/WaveFunctionCollapseVisualizer/blob/master/wfc.gif">here!</a>
+    </div>
     `, "#5a78af", false, false),
 
 ];
