@@ -6,7 +6,7 @@ export default [
     <div class="paragraph">
      <strong>Brawlback</strong> is a <i>W.I.P.</i> service comprised of a modification for Super Smash Bros Brawl as well as a fork of the <a href="https://dolphin-emu.org/">Dolphin Emulator</a>.
      <br/>The main technical features I implemented are a implementation of rollback netcode, 
-          a modification to the emulator's JIT to track and "rewind" dirty memory pages, and systems involved to rollback (go backward in time) and resimulate (jump forward in time) the game.
+          a <a href="https://github.com/FaultyPine/dolphin/blob/main/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.cpp#L150">modification to the emulator's JIT to track and "rewind" dirty memory pages</a>, and systems involved to rollback (go backward in time) and resimulate (jump forward in time) the game.
      <br/>
      </div>
 
